@@ -1,22 +1,16 @@
 #include <stdio.h>
 
 int main() {
-    float units, bill;
+    int salary;
+    float gross_salary;
 
-    printf("Enter electricity units consumed: ");
-    scanf("%f", &units);
+    printf("enter the basic salary");
+    scanf("%d", &salary);
 
-    if (units <= 100) {
-        bill = 5 * units;
-    }
-    else if (units <= 200) {
-        bill = 500 + (units - 100) * 7;
-    }
-    else {
-        bill = 1200 + (units - 200) * 10;
-    }
+    gross_salary = 1.5 * salary;
 
-    printf("Total bill amount: %.2f\n", bill);
+    printf("the gross salary:%f", gross_salary);
 
     return 0;
 }
+
